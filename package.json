@@ -1,0 +1,32 @@
+{
+	"name": "tasausdt",
+	"version": "1.0.0",
+	"description": "Scrapping a binance para extraer el precio del dolar paralelo (Una alternativa a AlCambio)",
+	"main": "app.mjs",
+	"scripts": {
+		"dev": "node app.mjs",
+		"scrap": "node scrap.mjs",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [
+		"USDT",
+		"Dolar",
+		"Paralelo",
+		"Binance",
+		"Scrapping",
+		"API",
+		"JavaScript"
+	],
+	"author": "Anónimo, Don Nadie",
+	"license": "ISC",
+	"dependencies": {
+		"cookie-parser": "^1.4.7",
+		"cors": "^2.8.5",
+		"express": "^5.1.0",
+		"morgan": "^1.10.1",
+		"playwright": "^1.54.2"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.10"
+	}
+}
